@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farhad Digital Professional Web Solution</title>
+    <!-- Tailwind CSS v3 (Super Compatible Stable CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#0b0f19',
+                        cardBg: '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0b0f19;
+        }
+        .neon-glow {
+            text-shadow: 0 0 10px rgba(99, 102, 241, 0.6), 0 0 20px rgba(168, 85, 247, 0.4);
+        }
+        .neon-border:hover {
+            box-shadow: 0 0 15px rgba(99, 102, 241, 0.4), 0 0 30px rgba(168, 85, 247, 0.2);
+            border-color: #a855f7;
+        }
+        .whatsapp-pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(34, 197, 94, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+    </style>
+</head>
+<body class="text-gray-200 overflow-x-hidden bg-[#0b0f19]">
+
+    <!-- 1. Header & Navigation -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-[#0b0f19]/80 backdrop-blur-md border-b border-gray-850">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent neon-glow">
+                Farhad Digital <span class="text-xs block text-gray-400 font-normal tracking-widest mt-0.5">Professional Web Solution</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#stats" class="hover:text-indigo-400 transition">Overview</a>
+                <a href="#skills" class="hover:text-indigo-400 transition">Skills</a>
+                <a href="#projects" class="hover:text-indigo-400 transition">Projects</a>
+                <a href="#testimonials" class="hover:text-indigo-400 transition">Reviews</a>
+                <a href="#contact" class="hover:text-indigo-400 transition">Contact</a>
+            </div>
+            <a href="https://wa.me/923415173905" target="_blank" class="bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-500 hover:to-emerald-500 text-white px-5 py-2 rounded-full text-sm font-semibold shadow-lg transition-all transform hover:scale-105 flex items-center gap-2">
+                <i class="fab fa-whatsapp text-lg"></i> Direct Chat
+            </a>
+        </nav>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="min-h-screen flex items-center justify-center pt-24 px-6 relative overflow-hidden">
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-indigo-600/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-600/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-4xl text-center z-10">
+            <span class="text-indigo-400 font-semibold tracking-widest uppercase text-sm block mb-3 animate-pulse">
+                Available for Freelance & Remote Work
+            </span>
+            <h1 class="text-4xl md:text-7xl font-extrabold tracking-tight mb-6 text-white">
+                Crafting Digital Gems With <br>
+                <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent neon-glow">
+                    Code & Imagination
+                </span>
+            </h1>
+            <p class="text-gray-400 text-base md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+                Hi, I'm <span class="text-white font-semibold">Farhad Digital</span>. I build high-performance web applications and fluid mobile experiences that clients absolutely love.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#projects" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white px-8 py-4 rounded-xl font-medium shadow-xl transition-all transform hover:-translate-y-1">
+                    View My Work <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                <a href="https://wa.me/923415173905" target="_blank" class="border border-green-700 bg-green-950/20 hover:bg-green-950/40 text-green-400 px-8 py-4 rounded-xl font-medium transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Me
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Stats Section -->
+    <section id="stats" class="py-12 max-w-7xl mx-auto px-6 relative z-10">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 bg-gray-900/40 backdrop-blur-md border border-gray-800 p-8 rounded-3xl text-center shadow-2xl">
+            <div>
+                <h2 class="text-3xl md:text-5xl font-extrabold bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent font-mono">20+</h2>
+                <p class="text-[10px] md:text-sm text-gray-400 font-medium uppercase tracking-wider mt-2">Projects Completed</p>
+            </div>
+            <div>
+                <h2 class="text-3xl md:text-5xl font-extrabold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent font-mono">99%</h2>
+                <p class="text-[10px] md:text-sm text-gray-400 font-medium uppercase tracking-wider mt-2">Success Rate</p>
+            </div>
+            <div>
+                <h2 class="text-3xl md:text-5xl font-extrabold bg-gradient-to-r from-teal-400 to-emerald-400 bg-clip-text text-transparent font-mono">15+</h2>
+                <p class="text-[10px] md:text-sm text-gray-400 font-medium uppercase tracking-wider mt-2">Global Clients</p>
+            </div>
+            <div>
+                <h2 class="text-3xl md:text-5xl font-extrabold bg-gradient-to-r from-orange-400 to-amber-400 bg-clip-text text-transparent font-mono">24/7</h2>
+                <p class="text-[10px] md:text-sm text-gray-400 font-medium uppercase tracking-wider mt-2">Live Support</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Skills Showcase Section -->
+    <section id="skills" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
+                My Technical Superpowers
+            </h2>
+            <p class="text-gray-400 mt-2">The tech stack I use to power modern solutions.</p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="bg-gray-900/60 border border-gray-800 p-6 rounded-2xl text-center transition-all neon-border">
+                <i class="fab fa-html5 text-orange-500 text-4xl mb-4"></i>
+                <h3 class="font-semibold text-lg text-white">HTML5 / CSS3</h3>
+            </div>
+            <div class="bg-gray-900/60 border border-gray-800 p-6 rounded-2xl text-center transition-all neon-border">
+                <i class="fab fa-js text-yellow-400 text-4xl mb-4"></i>
+                <h3 class="font-semibold text-lg text-white">JavaScript</h3>
+            </div>
+            <div class="bg-gray-900/60 border border-gray-800 p-6 rounded-2xl text-center transition-all neon-border">
+                <i class="fas fa-mobile-alt text-cyan-400 text-4xl mb-4"></i>
+                <h3 class="font-semibold text-lg text-white">Flutter & Dart</h3>
+            </div>
+            <div class="bg-gray-900/60 border border-gray-800 p-6 rounded-2xl text-center transition-all neon-border">
+                <i class="fas fa-wind text-teal-400 text-4xl mb-4"></i>
+                <h3 class="font-semibold text-lg text-white">Tailwind CSS</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Projects Showcase -->
+    <section id="projects" class="py-24 bg-gray-950/40 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
+                    Featured Masterpieces
+                </h2>
+                <p class="text-gray-400 mt-2">Real projects deployed and currently serving users worldwide.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Project 1: DevTools Hub -->
+                <div class="bg-gray-900/40 border border-gray-800 rounded-3xl overflow-hidden group hover:border-indigo-500 transition-all duration-300 flex flex-col justify-between shadow-xl">
+                    <div class="overflow-hidden bg-gray-950 h-52 relative border-b border-gray-800">
+                        <img src="https://images.unsplash.com/photo-1618477388954-7852f32655ec?auto=format&fit=crop&w=800&q=80" alt="DevTools Hub Preview" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-70 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-bold text-white group-hover:text-indigo-400 transition">DevTools Hub</h3>
+                            <span class="text-xs font-semibold bg-indigo-500/10 text-indigo-400 px-3 py-1 rounded-full border border-indigo-500/20">Live Suite</span>
+                        </div>
+                        <p class="text-gray-400 mb-6 leading-relaxed text-sm">
+                            A premium, 100% client-side web suite built for developers. Includes high-performance tools like WebP Image Compressor, QR Code Generator, and Code Minifiers.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs bg-gray-800 text-gray-300 px-3 py-1 rounded-md">HTML5</span>
+                            <span class="text-xs bg-gray-800 text-gray-300 px-3 py-1 rounded-md">Tailwind CSS</span>
+                            <span class="text-xs bg-gray-800 text-gray-300 px-3 py-1 rounded-md">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <a href="https://devtools-hub-olive.vercel.app" target="_blank" class="inline-flex items-center text-indigo-400 hover:text-indigo-300 font-medium transition">
+                            Launch Project <i class="fas fa-external-link-alt ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Voice AI App -->
+                <div class="bg-gray-900/40 border border-gray-800 rounded-3xl overflow-hidden group hover:border-purple-500 transition-all duration-300 flex flex-col justify-between shadow-xl">
+                    <div class="overflow-hidden bg-gray-950 h-52 relative border-b border-gray-800">
+                        <img src="https://images.unsplash.com/photo-1616763355548-1b606f439f86?auto=format&fit=crop&w=800&q=80" alt="Voice AI App Preview" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-70 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-bold text-white group-hover:text-purple-400 transition">Voice AI Note Summarizer</h3>
+                            <span class="text-xs font-semibold bg-purple-500/10 text-purple-400 px-3 py-1 rounded-full border border-purple-500/20">Mobile App</span>
+                        </div>
+                        <p class="text-gray-400 mb-6 leading-relaxed text-sm">
+                            An intelligent mobile application that converts voice notes into highly accurate text and automatically generates concise AI-driven bullet summaries using OpenAI APIs.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs bg-gray-800 text-gray-300 px-3 py-1 rounded-md">Flutter</span>
+                            <span class="text-xs bg-gray-800 text-gray-300 px-3 py-1 rounded-md">Dart</span>
+                            <span class="text-xs bg-gray-800 text-gray-300 px-3 py-1 rounded-md">OpenAI API</span>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <span class="inline-flex items-center text-purple-400 font-medium cursor-default">
+                            Built Framework <i class="fas fa-check-circle ml-2 text-sm"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Client Testimonials Section -->
+    <section id="testimonials" class="py-24 max-w-7xl mx-auto px-6 border-t border-gray-900">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
+                What Global Clients Say
+            </h2>
+            <p class="text-gray-400 mt-2">Trust built through premium code delivery.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-gray-900/30 border border-gray-800 p-8 rounded-2xl relative">
+                <div class="flex text-amber-400 text-sm mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p class="text-gray-400 text-sm italic mb-6">"Farhad delivered the project pixel-perfect and ahead of schedule. His understanding of UI animations and responsiveness is exceptional."</p>
+                <h4 class="font-semibold text-white text-base">- Tech Lead, United States</h4>
+            </div>
+            <div class="bg-gray-900/30 border border-gray-800 p-8 rounded-2xl relative">
+                <div class="flex text-amber-400 text-sm mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p class="text-gray-400 text-sm italic mb-6">"Incredibly professional web developer. He converted our static layout into a blazing fast live application seamlessly. Will hire again!"</p>
+                <h4 class="font-semibold text-white text-base">- Product Owner, UK</h4>
+            </div>
+            <div class="bg-gray-900/30 border border-gray-800 p-8 rounded-2xl relative">
+                <div class="flex text-amber-400 text-sm mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p class="text-gray-400 text-sm italic mb-6">"Great communication and top-tier code structure. The integration with APIs was flawless. Highly recommended for full-stack tasks."</p>
+                <h4 class="font-semibold text-white text-base">- Startup Founder, Germany</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Client Contact Form -->
+    <section id="contact" class="py-24 max-w-4xl mx-auto px-6">
+        <div class="bg-gray-900/40 border border-gray-800 rounded-3xl p-8 md:p-12 shadow-2xl relative">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
+                    Let's Build Something Legendary
+                </h2>
+                <p class="text-gray-400 mt-2">Have an interesting project or a job offer? Send a secure message right now.</p>
+            </div>
+
+            <form id="portfolio-form" action="https://formspree.io/f/mdabywpa" method="POST" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-400 mb-2">Your Name</label>
+                        <input type="text" name="name" required class="w-full bg-[#0b0f19] border border-gray-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500 transition">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-400 mb-2">Email Address</label>
+                        <input type="email" name="email" required class="w-full bg-[#0b0f19] border border-gray-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500 transition">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">Project Message</label>
+                    <textarea name="message" rows="5" required class="w-full bg-[#0b0f19] border border-gray-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-indigo-500 transition" placeholder="Describe your project requirements..."></textarea>
+                </div>
+                <button type="submit" class="w-full bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-semibold py-4 rounded-xl shadow-lg transition-all transform scale-[1.01] cursor-pointer">
+                    Send Secure Message <i class="fas fa-paper-plane ml-2"></i>
+                </button>
+            </form>
+
+            <div class="mt-10 pt-8 border-t border-gray-800 flex justify-center gap-6 text-xl text-gray-400">
+                <a href="#" target="_blank" title="Upwork Profile" class="hover:text-green-400 transition"><i class="fab fa-upwork"></i></a>
+                <a href="#" target="_blank" title="GitHub Source" class="hover:text-white transition"><i class="fab fa-github"></i></a>
+                <a href="https://wa.me/923415173905" target="_blank" title="WhatsApp Chat" class="hover:text-green-500 transition"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Professional Footer -->
+    <footer class="py-8 text-center text-sm text-gray-500 border-t border-gray-950 bg-[#070a10]">
+        <p>&copy; 2026 Farhad Digital. Handcrafted with <i class="fas fa-heart text-pink-500 animate-pulse"></i> for global client success.</p>
+    </footer>
+
+    <!-- 9. Floating WhatsApp Button -->
+    <a href="https://wa.me/923415173905" target="_blank" class="whatsapp-pulse fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-2xl z-50 transition-all transform hover:scale-110" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Vercel Web Analytics Insights Script -->
+    <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
